@@ -18,6 +18,7 @@ void ChgImg(cv::VideoCapture &cap, std::function<void(cv::Mat &&p, int id)> fun)
 void GetEdgeAndWrite(cv::Mat &&img, int id)
 {
     std::cout<<"START: "<<id<<std::endl;
+    std::cerr<<"QAQ\n";
     cv::Mat gray, edges;
     cv::cvtColor(img, gray, cv::COLOR_BGR2GRAY);
     cv::GaussianBlur(gray, gray, cv::Size(5, 5), 1.5);
