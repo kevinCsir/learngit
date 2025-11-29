@@ -1,0 +1,3 @@
+/home/kevin/CODE-2025A/tmp251124/build/CMakeFiles/MyProject.dir
+/home/kevin/CODE-2025A/tmp251124/build/CMakeFiles/edit_cache.dir
+/home/kevin/CODE-2025A/tmp251124/build/CMakeFiles/rebuild_cache.dir
